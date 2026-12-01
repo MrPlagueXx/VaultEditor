@@ -4,6 +4,8 @@
 
 **Your Vault. Your Rules.**
 
+[⬇️ Download Vault Editor — GitHub Releases](https://github.com/MrPlagueXx/VaultEditor/releases) • [Report a bug](https://github.com/MrPlagueXx/VaultEditor/issues)
+
 Fallout Shelter Vault Editor is a free, unofficial Android save editing application designed to give Overseers more control over their vaults.
 
 Modify your resources, dwellers, inventory, lunchboxes, pet carriers and much more directly from your Android device without needing a computer for everyday editing.
@@ -32,7 +34,7 @@ Modify your resources, dwellers, inventory, lunchboxes, pet carriers and much mo
 - Modify Stimpaks and RadAway.
 - Quickly maximize supported resources.
 
-### Rewards Editor
+### Rewards Editor (Experimental)
 
 - Add lunchboxes.
 - Add pet carriers.
@@ -82,7 +84,7 @@ Only download Vault Editor from the official MrPlagueXx GitHub repository.
 
 **Official download page:**
 
-https://github.com/MrPlagueXx/Fallout-Shelter-Vault-Editor/releases
+https://github.com/MrPlagueXx/VaultEditor/releases
 
 ---
 
@@ -219,6 +221,23 @@ Back up any important application data before uninstalling.
 
 ## ⚠️ Important Warnings
 
-- Always back up your original vault before editing.
+- Always keep an independent backup of your original vault.
 - Never edit a vault while Fallout Shelter is running.
-- Excess
+- Excessive values may cause unexpected behavior. Cloud synchronization may overwrite changes.
+- Compatibility varies by device and game version. Use at your own risk.
+
+## Privacy
+
+Vault Editor is designed for local save editing. Only grant Shizuku permissions you understand. Do not share personal saves or credentials publicly.
+
+## Support
+
+[Report bugs and suggestions](https://github.com/MrPlagueXx/VaultEditor/issues). Include your phone model, Android version, game version, editor version and error details.
+
+## Developer and disclaimer
+
+Developed by **MrPlague Studios**. [GitHub profile](https://github.com/MrPlagueXx).
+
+This is an unofficial utility, not affiliated with or endorsed by Bethesda. Fallout Shelter and related trademarks belong to their respective owners. Third-party components remain subject to their respective licenses.
+
+Copyright © 2026 MrPlague Studios, for original code and artwork, subject to third-party rights.
