@@ -1,90 +1,42 @@
 # ☢️ Fallout Shelter Vault Editor
 
-### Developed by MrPlague Studios
-
 **Your Vault. Your Rules.**
 
-[⬇️ Download Vault Editor — GitHub Releases](https://github.com/MrPlagueXx/VaultEditor/releases) • [Report a bug](https://github.com/MrPlagueXx/VaultEditor/issues)
+Developed by **MrPlague Studios**, Vault Editor is a free, unofficial Android utility that lets you customize your Fallout Shelter saves directly from your phone. Build up your resources, customize your dwellers, manage equipment and experiment with rewards without starting a new vault.
 
-Fallout Shelter Vault Editor is a free, unofficial Android save editing application designed to give Overseers more control over their vaults.
+[**⬇ Download Vault Editor**](https://github.com/MrPlagueXx/VaultEditor/releases) · [Report a bug](https://github.com/MrPlagueXx/VaultEditor/issues/new/choose) · [Privacy information](PRIVACY.md)
 
-Modify your resources, dwellers, inventory, lunchboxes, pet carriers and much more directly from your Android device without needing a computer for everyday editing.
+| Platform | Version | Price | Root |
+|---|---|---|---|
+| Android 7.0+ | 3.1.0 | Free | Not required on compatible devices |
 
----
+## What can you do with Vault Editor?
 
-## 📱 Application Information
-
-| Information | Details |
+| Feature | What you can customize |
 |---|---|
-| Developer | MrPlague Studios |
-| Version | 3.1.0 |
-| Platform | Android |
-| Minimum Android | Android 7.0 |
-| Price | Completely Free |
-| Root Required | No, on compatible devices |
-| Shizuku Support | Yes |
+| 💰 Resources | Caps, Nuka-Cola Quantum, food, water, power, Stimpaks and RadAway. Set custom amounts or maximize supported resources. |
+| 👥 Dwellers | Names, levels, SPECIAL attributes, supported health and happiness values. |
+| 🎒 Inventory | Add supported weapons and outfits using item IDs, duplicate or remove items and edit existing pet inventory records. |
+| 🎁 Rewards (experimental) | Lunchboxes, pet carriers, Mr. Handy boxes and starter packs. Choose custom amounts or presets of 10, 50, 100 and 999. |
+| 🏠 Vault overview | View vault information and room details. |
+| 🔍 Automatic save finder | Locate existing vault saves with Shizuku on compatible Android devices. |
+| 💾 Save management | Import and export saves manually, write directly to the game on compatible devices and create automatic backups. |
 
-## ✨ Features
+Reward generation is experimental and may not work with every game version. Always test small changes first.
 
-### Resource Editor
+## Get started
 
-- Edit caps.
-- Edit Nuka-Cola Quantum.
-- Modify food, water and power.
-- Modify Stimpaks and RadAway.
-- Quickly maximize supported resources.
+1. [Download the latest APK](https://github.com/MrPlagueXx/VaultEditor/releases).
+2. Install it on your Android device, allowing installation from your chosen source if prompted.
+3. Force stop Fallout Shelter and back up your vault.
+4. Import your save manually or use the automatic vault finder with Shizuku.
+5. Customize your vault, save your changes and reopen Fallout Shelter.
 
-### Rewards Editor (Experimental)
+## Choose your editing method
 
-- Add lunchboxes.
-- Add pet carriers.
-- Add Mr. Handy boxes.
-- Add starter packs.
-- Enter custom reward amounts.
-- Quickly add 10, 50, 100 or 999 rewards.
+**Automatic:** Use Shizuku to find and edit vault files directly on compatible devices.
 
-### Dweller Editor
-
-- Edit dweller names.
-- Modify SPECIAL statistics.
-- Modify dweller levels.
-- Edit supported health and happiness values.
-
-### Inventory Editor
-
-- Add supported weapons and outfits using game item IDs.
-- Edit existing pet inventory records.
-- Duplicate inventory items.
-- Remove unwanted items.
-
-### Additional Features
-
-- Automatic vault detection using Shizuku.
-- Direct game save editing on compatible devices.
-- Manual save importing and exporting.
-- Automatic save backups.
-- Vault information and room overview.
-- Custom fullscreen startup introduction.
-- Fallout-inspired interface.
-
-Some editing features are experimental and may behave differently depending on your game version.
-
----
-
-## 📥 Download and Installation
-
-1. Visit the Releases section of this GitHub repository.
-2. Download the latest available APK.
-3. Open the downloaded APK on your Android device.
-4. Allow installation from your browser or file manager if prompted.
-5. Install and launch Vault Editor.
-6. Watch the startup introduction to enter the application.
-
-Only download Vault Editor from the official MrPlagueXx GitHub repository.
-
-**Official download page:**
-
-https://github.com/MrPlagueXx/VaultEditor/releases
+**Manual:** Import a copied .sav file, make changes and export it for replacement using a compatible file-access method.
 
 ---
 
@@ -219,25 +171,20 @@ Back up any important application data before uninstalling.
 
 ---
 
-## ⚠️ Important Warnings
+## Before editing
 
-- Always keep an independent backup of your original vault.
-- Never edit a vault while Fallout Shelter is running.
-- Excessive values may cause unexpected behavior. Cloud synchronization may overwrite changes.
-- Compatibility varies by device and game version. Use at your own risk.
+Keep an independent backup of your original vault. Never edit while the game is running. Excessive values may cause unexpected behavior, and cloud synchronization may overwrite changes. Compatibility varies by device and game version.
 
-## Privacy
+## Support & feedback
 
-Vault Editor is designed for local save editing. Only grant Shizuku permissions you understand. Do not share personal saves or credentials publicly.
+Found a bug or have an idea for a new feature? [Open an issue](https://github.com/MrPlagueXx/VaultEditor/issues/new/choose). Include your device model, Android version, game version and editor version. Do not share private saves or credentials.
 
-## Support
+[Privacy information](PRIVACY.md)
 
-[Report bugs and suggestions](https://github.com/MrPlagueXx/VaultEditor/issues). Include your phone model, Android version, game version, editor version and error details.
+## About MrPlague Studios
 
-## Developer and disclaimer
+Developed by **MrPlague Studios** · [GitHub profile](https://github.com/MrPlagueXx)
 
-Developed by **MrPlague Studios**. [GitHub profile](https://github.com/MrPlagueXx).
-
-This is an unofficial utility, not affiliated with or endorsed by Bethesda. Fallout Shelter and related trademarks belong to their respective owners. Third-party components remain subject to their respective licenses.
+This independent, unofficial utility is not affiliated with or endorsed by Bethesda. Fallout Shelter and related trademarks belong to their respective owners. Third-party components remain subject to their respective licenses.
 
 Copyright © 2026 MrPlague Studios, for original code and artwork, subject to third-party rights.
